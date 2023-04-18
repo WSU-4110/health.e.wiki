@@ -1,4 +1,4 @@
-# **Health.E Project**
+# **Health.E Project Wiki**
 
 ## Motivation and Features
 
