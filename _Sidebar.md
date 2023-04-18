@@ -1,5 +1,5 @@
 # Home
-* https://github.com/WSU-4110/health.e/wiki 
+* [Home](https://github.com/WSU-4110/health.e/wiki)
 # Sprint Reviews
 * 
 * 
