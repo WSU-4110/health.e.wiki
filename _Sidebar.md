@@ -16,7 +16,7 @@
 * [Scrum Meeting Week 5](https://github.com/WSU-4110/health.e/wiki/Scrum-Meeting-Week-5)
 * [Scrum Meeting Week 6](https://github.com/WSU-4110/health.e/wiki/Scrum-Meeting-Week-6)
 * [Scrum Meeting Week 7](https://github.com/WSU-4110/health.e/wiki/Scrum-Meeting-Week-7)
-* [Scrum Meeting Week 8(https://github.com/WSU-4110/health.e/wiki/Scrum-Meeting-Week-8)
+* [Scrum Meeting Week 8](https://github.com/WSU-4110/health.e/wiki/Scrum-Meeting-Week-8)
 * [Scrum Meeting Week 9](https://github.com/WSU-4110/health.e/wiki/Scrum-Meeting-Week-9)
 * [Scrum Meeting Week 10](https://github.com/WSU-4110/health.e/wiki/Scrum-Meeting-Week-10)
 * [Scrum Meeting Week 11](https://github.com/WSU-4110/health.e/wiki/Scrum-Meeting-Week-11)
