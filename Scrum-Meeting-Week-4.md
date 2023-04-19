@@ -1,17 +1,16 @@
-
 # Previous Weeks Completion
-* John - Researched Workouts
-* Jason - Started working on calendar feature
-* Saifullah - Added Google, Facebook, and other login options
-* Mazin - Got a working database for login
-* Mingran - Finishing up the notifications
+* John - Learning how to use widgets / starting assessment
+* Jason - Learning and teaching how navigation works on flutter
+* Saifullah - Working on the login screen
+* Mazin - Learning Firebase
+* Mingran - Starting to work on notifications
 
 # Planned to Complete by Next Week
-* John - Start implement workouts into app
-* Jason - Finish calendar function
-* Saifullah - Work on pin verification
-* Mazin - Clean up the database to work fully with login
-* Mingran - Keep working on notification
+* John - Start working on assessment feature
+* Jason - Starting to implement navigation
+* Saifullah - Working on login and starting screen + google fonts
+* Mazin - Starting Database Schema
+* Mingran - Working the notification feature
 
 # Setbacks
-Learning how to merge properly to github
+Figuring out how to make and use widgets in flutter.
