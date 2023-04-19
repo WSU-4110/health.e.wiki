@@ -3,7 +3,7 @@ Everyone
 * Learn how to use Android Studio and Flutter
 
 
-John Sullivan
+John 
 * Create an assessment function for the users to gain information on their fitness level
 * Assemble team meetings 
 
