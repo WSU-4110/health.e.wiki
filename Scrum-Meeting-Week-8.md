@@ -13,4 +13,4 @@
 * Mingran - Keep working on notification
 
 # Setbacks
-Learning how to merge properly to github
+Fixing git ignore
