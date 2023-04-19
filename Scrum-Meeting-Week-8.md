@@ -1,16 +1,16 @@
 # Previous Weeks Completion
-* John - Researched Workouts
-* Jason - Started working on calendar feature
+* John - Adding information to workout page
+* Jason - Finishing calendar and working to make main page nicer
 * Saifullah - Added Google, Facebook, and other login options
 * Mazin - Got a working database for login
 * Mingran - Finishing up the notifications
 
 # Planned to Complete by Next Week
-* John - Start implement workouts into app
-* Jason - Finish calendar function
-* Saifullah - Work on pin verification
+* John - Implement workouts into app
+* Jason - Finish calendar function and working on main page
+* Saifullah - Final touches on login help with database connection
 * Mazin - Clean up the database to work fully with login
-* Mingran - Keep working on notification
+* Mingran - Finishing up notifcaiton feature
 
 # Setbacks
 Fixing git ignore
