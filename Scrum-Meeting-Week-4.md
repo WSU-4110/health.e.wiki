@@ -1,3 +1,5 @@
+
+
 # Previous Weeks Completion
 * John - Researched Workouts
 * Jason - Started working on calendar feature
