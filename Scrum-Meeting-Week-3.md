@@ -1,16 +1,17 @@
 # Previous Weeks Completion
-* John - Basic assessment completed
-* Jason - Navigation + Main Menu created
-* Saifullah - Login completed 
-* Mazin - Working on connecting login to database
-* Mingran - Working on notification
+* John - Installed Flutter and Android Studio
+* Jason - Installed Flutter and Android Studio
+* Saifullah - Installed Flutter and Android Studio
+* Mazin - Figured out that we need to use Firebase
+* Mingran - Installed Flutter and Android Studio
 
 # Planned to Complete by Next Week
-* John - Clean up assessment and start researching workouts
-* Jason - Working on calendar
-* Saifullah - Clean up login and add other login options
-* Mazin - Connect login to database
-* Mingran - Keep working on notification
+* John - Start working on assessment feature
+* Jason - Look into navigation on flutter
+* Saifullah - Start working on login process
+* Mazin - Learning Firebase/Flutter
+* Mingran - Starting the notification feature
 
 # Setbacks
-Learning how to merge properly to github
+Figuring out how to make and use widgets in flutter.
+
