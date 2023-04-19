@@ -1,1 +1,9 @@
-sprint 1 stuff
+# Tasks for Sprint 1
+
+John Sullivan
+
+* 
+* 
+* 
+
+
