@@ -10,4 +10,4 @@
 * Finishing touches
 
 # Setbacks
-Database CRUD (Create, Read Update) Issues
+Database CRUD (Create, Read, Update, Delete) Issues
