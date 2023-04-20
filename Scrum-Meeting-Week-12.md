@@ -5,7 +5,9 @@
 * Mazin - Helping 
 * Mingran - Fixed layout of notifications
 
-# Last week no more work to do
+# Last week 
+* Documentation
+* Finishing touches
 
 # Setbacks
 None
